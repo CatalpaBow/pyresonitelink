@@ -58,3 +58,11 @@ class AssetData(Response):
     """
 
     assetURL: str | None = None
+
+@dataclass
+class NewEntityID(Response):
+    """"Response containing new entity id.
+    Returned after creating an entity
+
+    """
+    entityID : str | None = None

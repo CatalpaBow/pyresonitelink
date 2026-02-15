@@ -327,6 +327,8 @@ def _init_type_registry() -> None:
     _register_type("slotData", response_types.SlotData)
     _register_type("componentData", response_types.ComponentData)
     _register_type("assetData", response_types.AssetData)
+    _register_type("newEntityId", response_types.NewEntityID)
+
 
     # Workers
     _register_type("slot", worker_types.Slot)
